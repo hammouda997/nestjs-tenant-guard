@@ -1,0 +1,27 @@
+{
+  "name": "@hammouda997/nestjs-tenant-guard",
+  "version": "0.1.0",
+  "description": "NestJS decorators and guards for multi-tenant organization isolation and RBAC",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/core": "^10.0.0"
+  },
+  "devDependencies": {
+    "@nestjs/common": "^10.4.15",
+    "@nestjs/core": "^10.4.15",
+    "typescript": "^5.7.2"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hammouda997/nestjs-tenant-guard"
+  },
+  "keywords": ["nestjs", "multi-tenant", "rbac", "saas", "guard"]
+}
